@@ -1,56 +1,19 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
-  <title>Korean Basics</title>
+  <meta charset="UTF-8" />
+  <title>Korean Study</title>
 
-  <link rel="manifest" href="manifest.json"/>
-  <link rel="stylesheet" href="style.css"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b1020" />
 
-  <meta name="theme-color" content="#0b1020"/>
-  <meta name="apple-mobile-web-app-capable" content="yes"/>
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png"/>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-  <div id="appShell">
-    <header id="topbar">
-      <div class="brand">
-        <div class="logo">K</div>
-        <div>
-          <div class="title">Korean Basics</div>
-          <div class="subtitle" id="subtitle">Beginner • FR+EN</div>
-        </div>
-      </div>
-      <button class="iconBtn" id="btnSettings" aria-label="Settings">
-        <span class="icon">⚙︎</span>
-      </button>
-    </header>
+  <div id="app"></div>
 
-    <main id="main">
-      <!-- content -->
-    </main>
-
-    <nav id="tabbar">
-      <button class="tab active" data-tab="home">
-        <span class="ticon">⌂</span><span class="tlabel">Home</span>
-      </button>
-      <button class="tab" data-tab="learn">
-        <span class="ticon">A</span><span class="tlabel">Learn</span>
-      </button>
-      <button class="tab" data-tab="practice">
-        <span class="ticon">✓</span><span class="tlabel">Practice</span>
-      </button>
-      <button class="tab" data-tab="review">
-        <span class="ticon">↻</span><span class="tlabel">Review</span>
-      </button>
-    </nav>
-  </div>
-
-  <div id="modalBackdrop" class="hidden"></div>
-  <div id="modal" class="hidden" role="dialog" aria-modal="true"></div>
-
-  <script src="app.js"></script>
+  <!-- JS는 반드시 body 맨 아래 -->
+  <script src="./app.js"></script>
 </body>
 </html>
