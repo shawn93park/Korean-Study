@@ -1,0 +1,1017 @@
+{
+  "meta": {
+    "version": "1.1.0",
+    "title": "Korean Basics",
+    "default_lang_mode": "both",
+    "tts_lang": "ko-KR"
+  },
+  "curriculum": [
+    {
+      "id": "wk1",
+      "title": {
+        "en": "Week 1: Start Reading Hangul",
+        "fr": "Semaine 1 : Commencer à lire le hangeul"
+      },
+      "lessons": [
+        {
+          "id": "l1",
+          "type": "hangul",
+          "title": {
+            "en": "Vowels (6 core)",
+            "fr": "Voyelles (6 de base)"
+          },
+          "targets": {
+            "en": "Recognize and pronounce ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ",
+            "fr": "Reconnaître et prononcer ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ"
+          }
+        },
+        {
+          "id": "l2",
+          "type": "hangul",
+          "title": {
+            "en": "Consonants (10 core)",
+            "fr": "Consonnes (10 de base)"
+          },
+          "targets": {
+            "en": "Recognize ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅎ",
+            "fr": "Reconnaître ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅎ"
+          }
+        },
+        {
+          "id": "l3",
+          "type": "compose",
+          "title": {
+            "en": "Build Syllables (CV)",
+            "fr": "Construire des syllabes (CV)"
+          },
+          "targets": {
+            "en": "Read 20 simple syllables: 가 나 다…",
+            "fr": "Lire 20 syllabes simples : 가 나 다…"
+          }
+        },
+        {
+          "id": "l4",
+          "type": "words",
+          "title": {
+            "en": "Survival Words (10)",
+            "fr": "Mots essentiels (10)"
+          },
+          "targets": {
+            "en": "Learn greetings + yes/no + sorry + water + restroom",
+            "fr": "Apprendre salutations + oui/non + excuse + eau + toilettes"
+          }
+        },
+        {
+          "id": "l5",
+          "type": "phrases",
+          "title": {
+            "en": "Survival Phrases (5)",
+            "fr": "Phrases essentielles (5)"
+          },
+          "targets": {
+            "en": "Use 주세요 / 어디예요 / 천천히 / 다시 / 얼마예요",
+            "fr": "Utiliser 주세요 / 어디예요 / 천천히 / 다시 / 얼마예요"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wk2",
+      "title": {
+        "en": "Week 2: Produce Useful Sentences",
+        "fr": "Semaine 2 : Produire des phrases utiles"
+      },
+      "lessons": [
+        {
+          "id": "l6",
+          "type": "patterns",
+          "title": {
+            "en": "Sentence Patterns (3)",
+            "fr": "Structures (3)"
+          },
+          "targets": {
+            "en": "Introduce yourself + wants + it's okay",
+            "fr": "Se présenter + vouloir + ça va"
+          }
+        },
+        {
+          "id": "l7",
+          "type": "review",
+          "title": {
+            "en": "Review & Mini Tests",
+            "fr": "Révision & mini tests"
+          },
+          "targets": {
+            "en": "Daily review, short quizzes",
+            "fr": "Révision quotidienne, quiz courts"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wk3",
+      "title": {
+        "en": "Week 3: Batchim & Linking",
+        "fr": "Semaine 3 : 받침 et liaison"
+      },
+      "lessons": [
+        {
+          "id": "l8",
+          "type": "batchim",
+          "title": {
+            "en": "Batchim basics",
+            "fr": "Bases du 받침"
+          },
+          "targets": {
+            "en": "Read ㄴ/ㅁ/ㅇ finals + common words",
+            "fr": "Lire finales ㄴ/ㅁ/ㅇ + mots courants"
+          }
+        },
+        {
+          "id": "l9",
+          "type": "rules",
+          "title": {
+            "en": "Pronunciation rules",
+            "fr": "Règles de prononciation"
+          },
+          "targets": {
+            "en": "ㅇ silent, linking, polite endings",
+            "fr": "ㅇ muet, liaison, terminaisons polies"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wk4",
+      "title": {
+        "en": "Week 4: Daily Topics",
+        "fr": "Semaine 4 : Thèmes du quotidien"
+      },
+      "lessons": [
+        {
+          "id": "l10",
+          "type": "words",
+          "title": {
+            "en": "Food & transport pack",
+            "fr": "Pack nourriture & transport"
+          },
+          "targets": {
+            "en": "Order food + move around",
+            "fr": "Commander + se déplacer"
+          }
+        },
+        {
+          "id": "l11",
+          "type": "practice",
+          "title": {
+            "en": "Quizzes & review habit",
+            "fr": "Quiz & routine de révision"
+          },
+          "targets": {
+            "en": "5-min daily quiz + SRS",
+            "fr": "Quiz 5 min/jour + SRS"
+          }
+        }
+      ]
+    }
+  ],
+  "hangul": {
+    "consonants_core": [
+      {
+        "k": "ㄱ",
+        "r": "g/k",
+        "fr": "comme 'g' léger / parfois 'k'",
+        "en": "like a soft 'g' / sometimes 'k'"
+      },
+      {
+        "k": "ㄴ",
+        "r": "n",
+        "fr": "comme 'n'",
+        "en": "like 'n'"
+      },
+      {
+        "k": "ㄷ",
+        "r": "d/t",
+        "fr": "comme 'd' / parfois 't'",
+        "en": "like 'd' / sometimes 't'"
+      },
+      {
+        "k": "ㄹ",
+        "r": "r/l",
+        "fr": "entre 'r' léger et 'l'",
+        "en": "between a light 'r' and 'l'"
+      },
+      {
+        "k": "ㅁ",
+        "r": "m",
+        "fr": "comme 'm'",
+        "en": "like 'm'"
+      },
+      {
+        "k": "ㅂ",
+        "r": "b/p",
+        "fr": "comme 'b' / parfois 'p'",
+        "en": "like 'b' / sometimes 'p'"
+      },
+      {
+        "k": "ㅅ",
+        "r": "s",
+        "fr": "comme 's'",
+        "en": "like 's'"
+      },
+      {
+        "k": "ㅇ",
+        "r": "(silent)/ng",
+        "fr": "muet au début; 'ng' à la fin",
+        "en": "silent at start; 'ng' at the end"
+      },
+      {
+        "k": "ㅈ",
+        "r": "j/ch",
+        "fr": "entre 'j' et 'tch'",
+        "en": "between 'j' and 'ch'"
+      },
+      {
+        "k": "ㅎ",
+        "r": "h",
+        "fr": "comme 'h' soufflé",
+        "en": "like a breathy 'h'"
+      }
+    ],
+    "vowels_core": [
+      {
+        "k": "ㅏ",
+        "r": "a",
+        "fr": "comme 'a'",
+        "en": "like 'a' in 'father'"
+      },
+      {
+        "k": "ㅓ",
+        "r": "eo",
+        "fr": "comme 'o' ouvert (entre 'o' et 'e')",
+        "en": "open 'uh' (between 'o' and 'e')"
+      },
+      {
+        "k": "ㅗ",
+        "r": "o",
+        "fr": "comme 'o'",
+        "en": "like 'o'"
+      },
+      {
+        "k": "ㅜ",
+        "r": "u",
+        "fr": "comme 'ou'",
+        "en": "like 'oo' in 'food'"
+      },
+      {
+        "k": "ㅡ",
+        "r": "eu",
+        "fr": "son neutre, lèvres relâchées",
+        "en": "neutral sound, relaxed lips"
+      },
+      {
+        "k": "ㅣ",
+        "r": "i",
+        "fr": "comme 'i'",
+        "en": "like 'ee' in 'see'"
+      }
+    ]
+  },
+  "study": {
+    "words": [
+      {
+        "id": "w1",
+        "ko": "안녕하세요",
+        "ro": "annyeonghaseyo",
+        "fr": "bonjour (polie)",
+        "en": "hello (polite)",
+        "ex_ko": "안녕하세요. 처음 뵙겠습니다.",
+        "ex_fr": "Bonjour. Enchanté(e).",
+        "ex_en": "Hello. Nice to meet you.",
+        "tags": [
+          "greeting"
+        ]
+      },
+      {
+        "id": "w2",
+        "ko": "감사합니다",
+        "ro": "gamsahamnida",
+        "fr": "merci (polie)",
+        "en": "thank you (polite)",
+        "ex_ko": "도와주셔서 감사합니다.",
+        "ex_fr": "Merci pour votre aide.",
+        "ex_en": "Thank you for your help.",
+        "tags": [
+          "polite"
+        ]
+      },
+      {
+        "id": "w3",
+        "ko": "네",
+        "ro": "ne",
+        "fr": "oui",
+        "en": "yes",
+        "ex_ko": "네, 알겠습니다.",
+        "ex_fr": "Oui, compris.",
+        "ex_en": "Yes, understood.",
+        "tags": [
+          "answer"
+        ]
+      },
+      {
+        "id": "w4",
+        "ko": "아니요",
+        "ro": "aniyo",
+        "fr": "non",
+        "en": "no",
+        "ex_ko": "아니요, 괜찮아요.",
+        "ex_fr": "Non, ça va.",
+        "ex_en": "No, it's okay.",
+        "tags": [
+          "answer"
+        ]
+      },
+      {
+        "id": "w5",
+        "ko": "죄송합니다",
+        "ro": "joesonghamnida",
+        "fr": "désolé(e) / excusez-moi",
+        "en": "sorry / excuse me",
+        "ex_ko": "죄송합니다. 다시 말해 주세요.",
+        "ex_fr": "Désolé(e). Répétez, s’il vous plaît.",
+        "ex_en": "Sorry. Please say it again.",
+        "tags": [
+          "polite"
+        ]
+      },
+      {
+        "id": "w6",
+        "ko": "주세요",
+        "ro": "juseyo",
+        "fr": "s’il vous plaît (donnez-moi)",
+        "en": "please (give me)",
+        "ex_ko": "물 주세요.",
+        "ex_fr": "De l’eau, s’il vous plaît.",
+        "ex_en": "Water, please.",
+        "tags": [
+          "survival"
+        ]
+      },
+      {
+        "id": "w7",
+        "ko": "어디",
+        "ro": "eodi",
+        "fr": "où",
+        "en": "where",
+        "ex_ko": "화장실 어디예요?",
+        "ex_fr": "Où sont les toilettes ?",
+        "ex_en": "Where is the restroom?",
+        "tags": [
+          "survival"
+        ]
+      },
+      {
+        "id": "w8",
+        "ko": "물",
+        "ro": "mul",
+        "fr": "eau",
+        "en": "water",
+        "ex_ko": "물 주세요.",
+        "ex_fr": "De l’eau, s’il vous plaît.",
+        "ex_en": "Water, please.",
+        "tags": [
+          "cafe"
+        ]
+      },
+      {
+        "id": "w9",
+        "ko": "화장실",
+        "ro": "hwajangsil",
+        "fr": "toilettes",
+        "en": "restroom / toilet",
+        "ex_ko": "화장실 어디예요?",
+        "ex_fr": "Où sont les toilettes ?",
+        "ex_en": "Where is the restroom?",
+        "tags": [
+          "survival"
+        ]
+      },
+      {
+        "id": "w10",
+        "ko": "얼마",
+        "ro": "eolma",
+        "fr": "combien",
+        "en": "how much",
+        "ex_ko": "이거 얼마예요?",
+        "ex_fr": "C’est combien ?",
+        "ex_en": "How much is this?",
+        "tags": [
+          "shopping"
+        ]
+      },
+      {
+        "id": "w11",
+        "ko": "하나",
+        "ro": "hana",
+        "fr": "un (1)",
+        "en": "one (1)",
+        "ex_ko": "하나 주세요.",
+        "ex_fr": "Un, s’il vous plaît.",
+        "ex_en": "One, please.",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "id": "w12",
+        "ko": "둘",
+        "ro": "dul",
+        "fr": "deux (2)",
+        "en": "two (2)",
+        "ex_ko": "둘 있어요.",
+        "ex_fr": "J’en ai deux.",
+        "ex_en": "I have two.",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "id": "w13",
+        "ko": "셋",
+        "ro": "set",
+        "fr": "trois (3)",
+        "en": "three (3)",
+        "ex_ko": "셋 주세요.",
+        "ex_fr": "Trois, s’il vous plaît.",
+        "ex_en": "Three, please.",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "id": "w14",
+        "ko": "넷",
+        "ro": "net",
+        "fr": "quatre (4)",
+        "en": "four (4)",
+        "ex_ko": "넷이에요.",
+        "ex_fr": "C’est quatre.",
+        "ex_en": "It’s four.",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "id": "w15",
+        "ko": "다섯",
+        "ro": "daseot",
+        "fr": "cinq (5)",
+        "en": "five (5)",
+        "ex_ko": "다섯 개요.",
+        "ex_fr": "Cinq pièces.",
+        "ex_en": "Five items.",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "id": "w16",
+        "ko": "여섯",
+        "ro": "yeoseot",
+        "fr": "six (6)",
+        "en": "six (6)",
+        "ex_ko": "여섯 시예요.",
+        "ex_fr": "Il est six heures.",
+        "ex_en": "It’s six o’clock.",
+        "tags": [
+          "numbers",
+          "time"
+        ]
+      },
+      {
+        "id": "w17",
+        "ko": "일곱",
+        "ro": "ilgop",
+        "fr": "sept (7)",
+        "en": "seven (7)",
+        "ex_ko": "일곱 명이에요.",
+        "ex_fr": "Nous sommes sept.",
+        "ex_en": "We are seven people.",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "id": "w18",
+        "ko": "여덟",
+        "ro": "yeodeol",
+        "fr": "huit (8)",
+        "en": "eight (8)",
+        "ex_ko": "여덟 개 주세요.",
+        "ex_fr": "Huit, s’il vous plaît.",
+        "ex_en": "Eight, please.",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "id": "w19",
+        "ko": "아홉",
+        "ro": "ahop",
+        "fr": "neuf (9)",
+        "en": "nine (9)",
+        "ex_ko": "아홉 시예요.",
+        "ex_fr": "Il est neuf heures.",
+        "ex_en": "It’s nine o’clock.",
+        "tags": [
+          "numbers",
+          "time"
+        ]
+      },
+      {
+        "id": "w20",
+        "ko": "열",
+        "ro": "yeol",
+        "fr": "dix (10)",
+        "en": "ten (10)",
+        "ex_ko": "열 개요.",
+        "ex_fr": "Dix pièces.",
+        "ex_en": "Ten items.",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "id": "w21",
+        "ko": "지하철",
+        "ro": "jihacheol",
+        "fr": "métro",
+        "en": "subway",
+        "ex_ko": "지하철 어디예요?",
+        "ex_fr": "Où est le métro ?",
+        "ex_en": "Where is the subway?",
+        "tags": [
+          "transport"
+        ]
+      },
+      {
+        "id": "w22",
+        "ko": "버스",
+        "ro": "beoseu",
+        "fr": "bus",
+        "en": "bus",
+        "ex_ko": "버스 타요.",
+        "ex_fr": "Je prends le bus.",
+        "ex_en": "I take the bus.",
+        "tags": [
+          "transport"
+        ]
+      },
+      {
+        "id": "w23",
+        "ko": "택시",
+        "ro": "taeksi",
+        "fr": "taxi",
+        "en": "taxi",
+        "ex_ko": "택시 주세요.",
+        "ex_fr": "Un taxi, s’il vous plaît.",
+        "ex_en": "A taxi, please.",
+        "tags": [
+          "transport"
+        ]
+      },
+      {
+        "id": "w24",
+        "ko": "역",
+        "ro": "yeok",
+        "fr": "station",
+        "en": "station",
+        "ex_ko": "역에 가요.",
+        "ex_fr": "Je vais à la station.",
+        "ex_en": "I’m going to the station.",
+        "tags": [
+          "transport"
+        ]
+      },
+      {
+        "id": "w25",
+        "ko": "커피",
+        "ro": "keopi",
+        "fr": "café",
+        "en": "coffee",
+        "ex_ko": "커피 주세요.",
+        "ex_fr": "Un café, s’il vous plaît.",
+        "ex_en": "Coffee, please.",
+        "tags": [
+          "food"
+        ]
+      },
+      {
+        "id": "w26",
+        "ko": "물",
+        "ro": "mul",
+        "fr": "eau",
+        "en": "water",
+        "ex_ko": "물 주세요.",
+        "ex_fr": "De l’eau, s’il vous plaît.",
+        "ex_en": "Water, please.",
+        "tags": [
+          "food"
+        ]
+      },
+      {
+        "id": "w27",
+        "ko": "빵",
+        "ro": "ppang",
+        "fr": "pain",
+        "en": "bread",
+        "ex_ko": "빵 있어요?",
+        "ex_fr": "Vous avez du pain ?",
+        "ex_en": "Do you have bread?",
+        "tags": [
+          "food"
+        ]
+      },
+      {
+        "id": "w28",
+        "ko": "맛있어요",
+        "ro": "masisseoyo",
+        "fr": "c’est délicieux",
+        "en": "it’s delicious",
+        "ex_ko": "맛있어요!",
+        "ex_fr": "C’est délicieux !",
+        "ex_en": "It’s delicious!",
+        "tags": [
+          "food"
+        ]
+      },
+      {
+        "id": "w29",
+        "ko": "얼마예요",
+        "ro": "eolmayeyo",
+        "fr": "c’est combien ?",
+        "en": "how much is it?",
+        "ex_ko": "이거 얼마예요?",
+        "ex_fr": "C’est combien ?",
+        "ex_en": "How much is this?",
+        "tags": [
+          "shopping"
+        ]
+      },
+      {
+        "id": "w30",
+        "ko": "카드",
+        "ro": "kadeu",
+        "fr": "carte (CB)",
+        "en": "card (payment)",
+        "ex_ko": "카드 돼요?",
+        "ex_fr": "Carte, ça marche ?",
+        "ex_en": "Do you take card?",
+        "tags": [
+          "shopping"
+        ]
+      },
+      {
+        "id": "w31",
+        "ko": "현금",
+        "ro": "hyeongeum",
+        "fr": "espèces",
+        "en": "cash",
+        "ex_ko": "현금 있어요.",
+        "ex_fr": "J’ai du cash.",
+        "ex_en": "I have cash.",
+        "tags": [
+          "shopping"
+        ]
+      },
+      {
+        "id": "w32",
+        "ko": "영수증",
+        "ro": "yeongsujeung",
+        "fr": "reçu",
+        "en": "receipt",
+        "ex_ko": "영수증 주세요.",
+        "ex_fr": "Le reçu, s’il vous plaît.",
+        "ex_en": "Receipt, please.",
+        "tags": [
+          "shopping"
+        ]
+      },
+      {
+        "id": "w33",
+        "ko": "도와주세요",
+        "ro": "dowajuseyo",
+        "fr": "aidez-moi, s’il vous plaît",
+        "en": "please help me",
+        "ex_ko": "도와주세요!",
+        "ex_fr": "Aidez-moi !",
+        "ex_en": "Help me!",
+        "tags": [
+          "emergency"
+        ]
+      },
+      {
+        "id": "w34",
+        "ko": "괜찮아요",
+        "ro": "gwaenchanayo",
+        "fr": "ça va / pas de souci",
+        "en": "it’s okay / no problem",
+        "ex_ko": "괜찮아요.",
+        "ex_fr": "Ça va.",
+        "ex_en": "It’s okay.",
+        "tags": [
+          "emergency"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p1",
+        "ko": "___ 주세요.",
+        "fr": "Donnez-moi ___, s’il vous plaît.",
+        "en": "Please give me ___ .",
+        "hint_fr": "Remplace ___ par un nom (물/커피/영수증).",
+        "hint_en": "Replace ___ with a noun (water/coffee/receipt)."
+      },
+      {
+        "id": "p2",
+        "ko": "___ 어디예요?",
+        "fr": "Où est ___ ?",
+        "en": "Where is ___ ?",
+        "hint_fr": "Ex: 화장실/지하철.",
+        "hint_en": "E.g., restroom/subway."
+      },
+      {
+        "id": "p3",
+        "ko": "천천히 말해 주세요.",
+        "fr": "Parlez lentement, s’il vous plaît.",
+        "en": "Please speak slowly."
+      },
+      {
+        "id": "p4",
+        "ko": "다시 말해 주세요.",
+        "fr": "Répétez, s’il vous plaît.",
+        "en": "Please say it again."
+      },
+      {
+        "id": "p5",
+        "ko": "이거 얼마예요?",
+        "fr": "C’est combien ?",
+        "en": "How much is this?"
+      },
+      {
+        "id": "p6",
+        "ko": "카드 돼요?",
+        "fr": "Vous acceptez la carte ?",
+        "en": "Do you take card?"
+      },
+      {
+        "id": "p7",
+        "ko": "현금 있어요.",
+        "fr": "J’ai des espèces.",
+        "en": "I have cash."
+      },
+      {
+        "id": "p8",
+        "ko": "여기요.",
+        "fr": "Voilà / ici.",
+        "en": "Here you go."
+      },
+      {
+        "id": "p9",
+        "ko": "괜찮아요.",
+        "fr": "Ça va / pas de souci.",
+        "en": "It’s okay / no problem."
+      },
+      {
+        "id": "p10",
+        "ko": "도와주세요!",
+        "fr": "Aidez-moi !",
+        "en": "Help me!"
+      }
+    ],
+    "patterns": [
+      {
+        "id": "pt1",
+        "pattern": "저는 ___예요.",
+        "fr": "Je suis ___ (polie).",
+        "en": "I am ___ (polite).",
+        "examples": [
+          {
+            "ko": "저는 민수예요.",
+            "fr": "Je suis Minsu.",
+            "en": "I am Minsu."
+          },
+          {
+            "ko": "저는 모로코 사람이에요.",
+            "fr": "Je suis marocain(e).",
+            "en": "I am Moroccan."
+          }
+        ]
+      },
+      {
+        "id": "pt2",
+        "pattern": "___ 하고 싶어요.",
+        "fr": "Je veux ___ / j’aimerais ___.",
+        "en": "I want to ___ / I’d like to ___.",
+        "examples": [
+          {
+            "ko": "한국어 공부하고 싶어요.",
+            "fr": "Je veux étudier le coréen.",
+            "en": "I want to study Korean."
+          },
+          {
+            "ko": "물 마시고 싶어요.",
+            "fr": "Je veux boire de l’eau.",
+            "en": "I want to drink water."
+          }
+        ]
+      },
+      {
+        "id": "pt3",
+        "pattern": "___ 괜찮아요.",
+        "fr": "Ça va / c’est bon / pas de souci.",
+        "en": "It’s okay / no problem.",
+        "examples": [
+          {
+            "ko": "괜찮아요.",
+            "fr": "Ça va.",
+            "en": "It’s okay."
+          },
+          {
+            "ko": "지금 괜찮아요.",
+            "fr": "C’est bon maintenant.",
+            "en": "It’s okay now."
+          }
+        ]
+      },
+      {
+        "id": "pt4",
+        "pattern": "___ 있어요?",
+        "fr": "Vous avez ___ ? / Il y a ___ ?",
+        "en": "Do you have ___ ? / Is there ___ ?",
+        "examples": [
+          {
+            "ko": "물 있어요?",
+            "fr": "Vous avez de l’eau ?",
+            "en": "Do you have water?"
+          },
+          {
+            "ko": "화장실 있어요?",
+            "fr": "Il y a des toilettes ?",
+            "en": "Is there a restroom?"
+          }
+        ]
+      }
+    ]
+  },
+  "pronunciation": [
+    {
+      "id": "r1",
+      "title": {
+        "en": "Basic idea: 1 block = 1 syllable",
+        "fr": "Idée de base : 1 bloc = 1 syllabe"
+      },
+      "en": "Korean is written in blocks. Each block is read as one syllable (ex: 가 = ㄱ+ㅏ).",
+      "fr": "Le coréen s’écrit en blocs. Chaque bloc se lit comme une syllabe (ex : 가 = ㄱ+ㅏ).",
+      "examples": [
+        "가",
+        "나",
+        "다"
+      ]
+    },
+    {
+      "id": "r2",
+      "title": {
+        "en": "Final consonant (받침): sound is reduced",
+        "fr": "Consonne finale (받침) : son réduit"
+      },
+      "en": "At the end of a syllable, many consonants sound shorter/closed (ex: 박 ends like 'p' but softer).",
+      "fr": "En fin de syllabe, beaucoup de consonnes sont plus courtes/fermées (ex : 박 finit comme 'p' mais plus doux).",
+      "examples": [
+        "박",
+        "밥",
+        "꽃"
+      ]
+    },
+    {
+      "id": "r3",
+      "title": {
+        "en": "ㅇ is silent at the start",
+        "fr": "ㅇ est muet au début"
+      },
+      "en": "At the start of a syllable, ㅇ has no sound. At the end, it is 'ng'.",
+      "fr": "Au début d’une syllabe, ㅇ n’a pas de son. À la fin, c’est 'ng'.",
+      "examples": [
+        "아",
+        "오",
+        "앙"
+      ]
+    },
+    {
+      "id": "r4",
+      "title": {
+        "en": "Linking (연음): sounds connect",
+        "fr": "Liaison (연음) : les sons se lient"
+      },
+      "en": "When a syllable ends with a consonant and the next begins with a vowel (ㅇ), the consonant can move to the next syllable sound.",
+      "fr": "Quand une syllabe finit par une consonne et la suivante commence par une voyelle (ㅇ), la consonne peut se lier au son suivant.",
+      "examples": [
+        "한국어",
+        "읽어요"
+      ]
+    },
+    {
+      "id": "r5",
+      "title": {
+        "en": "Polite endings are common",
+        "fr": "Les terminaisons polies sont fréquentes"
+      },
+      "en": "Beginner-friendly polite forms: ~요, ~습니다. Start with them for daily use.",
+      "fr": "Formes polies pour débutants : ~요, ~습니다. Commence avec elles au quotidien.",
+      "examples": [
+        "안녕하세요",
+        "감사합니다"
+      ]
+    }
+  ],
+  "batchim": {
+    "title": {
+      "en": "Batchim (받침) — starter set",
+      "fr": "Batchim (받침) — kit de départ"
+    },
+    "notes_en": "Tap each example to hear it. Start with ㄴ/ㅁ/ㅇ, then ㄱ/ㄹ/ㅂ.",
+    "notes_fr": "Appuie sur chaque exemple pour l’entendre. Commence par ㄴ/ㅁ/ㅇ, puis ㄱ/ㄹ/ㅂ.",
+    "sets": [
+      {
+        "name": {
+          "en": "Easy finals",
+          "fr": "Finales faciles"
+        },
+        "items": [
+          {
+            "ko": "안",
+            "en": "an",
+            "fr": "an"
+          },
+          {
+            "ko": "암",
+            "en": "am",
+            "fr": "am"
+          },
+          {
+            "ko": "앙",
+            "en": "ang",
+            "fr": "ang"
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "Common finals",
+          "fr": "Finales courantes"
+        },
+        "items": [
+          {
+            "ko": "악",
+            "en": "ak",
+            "fr": "ak"
+          },
+          {
+            "ko": "알",
+            "en": "al",
+            "fr": "al"
+          },
+          {
+            "ko": "압",
+            "en": "ap",
+            "fr": "ap"
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "Real words",
+          "fr": "Vrais mots"
+        },
+        "items": [
+          {
+            "ko": "한국",
+            "en": "Korea",
+            "fr": "Corée"
+          },
+          {
+            "ko": "밥",
+            "en": "rice/meal",
+            "fr": "riz/repas"
+          },
+          {
+            "ko": "물",
+            "en": "water",
+            "fr": "eau"
+          }
+        ]
+      }
+    ]
+  }
+}
